@@ -70,8 +70,6 @@
 | Repository | Description | Language |
 | :--- | :--- | :---: |
 | **[NUR](https://github.com/wangxiaoerYah/NUR)** | Personal Nix User Repository packages & modules | `Nix` |
-| **[nix-on-droid](https://github.com/wangxiaoerYah/nix-on-droid)** | Nix-enabled environment for Android devices (fork) | `Nix` |
-| **[nix-on-droid-app](https://github.com/wangxiaoerYah/nix-on-droid-app)** | Android app for running Nix package manager (fork) | `Java` |
 
 ---
 
